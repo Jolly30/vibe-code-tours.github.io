@@ -21,7 +21,8 @@
     "builders": "Builders",
     "cohort1": "Cohort 1",
     "gallery": "Gallery",
-    "projects": "Projects"
+    "projects": "Projects",
+    "blog": "Blog"
   },
   "footer": {
     "rights": "© 2026 Vibe Code Tours",
@@ -593,5 +594,15 @@
       "library": "Library",
       "other": "Other"
     }
+  },
+  "blog": {
+    "label": "Blog",
+    "heading": "Student Blog",
+    "intro": "Journeys written by builders. Each post links to its author's card on the cohort roster.",
+    "all": "All",
+    "empty": "No posts yet.",
+    "by": "By",
+    "guideLink": "How to write a post",
+    "backToBlog": "← Back to blog"
   }
 }
